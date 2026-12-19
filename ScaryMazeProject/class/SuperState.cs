@@ -8,19 +8,28 @@ namespace ScaryMazeProject
 {
     public sealed class SuperState: IState
     {
-        public void EatApple()
+        private SuperState()
         {
-
         }
 
-        public void TakeDiamond()
-        {
+        public static SuperState Instance = new SuperState();
 
+        // Restore the player's energy to max
+        public void EatApple(Player player)
+        {
+            player.Energy = player.EnergyMax;
         }
 
-        public void HitGhost()
+        // Double the value
+        public void TakeDiamond(Player player)
         {
+            player.Diamonds += 2;
+        }
 
+        // Lose protection in Super state
+        public void HitGhost(Player player)
+        {
+            player.State = NormalState.Instance;
         }
     }
 }

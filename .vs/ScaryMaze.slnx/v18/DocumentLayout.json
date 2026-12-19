@@ -3,20 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\management\\source\\repos\\ScaryMaze\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{13322FF6-C896-7952-045E-7D5E4D899CCE}|ScaryMazeProject\\ScaryMazeProject.csproj|c:\\users\\management\\source\\repos\\scarymaze\\scarymazeproject\\class\\ghost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{13322FF6-C896-7952-045E-7D5E4D899CCE}|ScaryMazeProject\\ScaryMazeProject.csproj|solutionrelative:scarymazeproject\\class\\ghost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{13322FF6-C896-7952-045E-7D5E4D899CCE}|ScaryMazeProject\\ScaryMazeProject.csproj|c:\\users\\management\\source\\repos\\scarymaze\\scarymazeproject\\class\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13322FF6-C896-7952-045E-7D5E4D899CCE}|ScaryMazeProject\\ScaryMazeProject.csproj|solutionrelative:scarymazeproject\\class\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{13322FF6-C896-7952-045E-7D5E4D899CCE}|ScaryMazeProject\\ScaryMazeProject.csproj|c:\\users\\management\\source\\repos\\scarymaze\\scarymazeproject\\class\\superstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{13322FF6-C896-7952-045E-7D5E4D899CCE}|ScaryMazeProject\\ScaryMazeProject.csproj|solutionrelative:scarymazeproject\\class\\superstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{13322FF6-C896-7952-045E-7D5E4D899CCE}|ScaryMazeProject\\ScaryMazeProject.csproj|c:\\users\\management\\source\\repos\\scarymaze\\scarymazeproject\\class\\direction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13322FF6-C896-7952-045E-7D5E4D899CCE}|ScaryMazeProject\\ScaryMazeProject.csproj|solutionrelative:scarymazeproject\\class\\direction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{13322FF6-C896-7952-045E-7D5E4D899CCE}|ScaryMazeProject\\ScaryMazeProject.csproj|c:\\users\\management\\source\\repos\\scarymaze\\scarymazeproject\\class\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{13322FF6-C896-7952-045E-7D5E4D899CCE}|ScaryMazeProject\\ScaryMazeProject.csproj|solutionrelative:scarymazeproject\\class\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{13322FF6-C896-7952-045E-7D5E4D899CCE}|ScaryMazeProject\\ScaryMazeProject.csproj|c:\\users\\management\\source\\repos\\scarymaze\\scarymazeproject\\class\\direction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{13322FF6-C896-7952-045E-7D5E4D899CCE}|ScaryMazeProject\\ScaryMazeProject.csproj|solutionrelative:scarymazeproject\\class\\direction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{13322FF6-C896-7952-045E-7D5E4D899CCE}|ScaryMazeProject\\ScaryMazeProject.csproj|c:\\users\\management\\source\\repos\\scarymaze\\scarymazeproject\\class\\ghost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13322FF6-C896-7952-045E-7D5E4D899CCE}|ScaryMazeProject\\ScaryMazeProject.csproj|solutionrelative:scarymazeproject\\class\\ghost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{13322FF6-C896-7952-045E-7D5E4D899CCE}|ScaryMazeProject\\ScaryMazeProject.csproj|c:\\users\\management\\source\\repos\\scarymaze\\scarymazeproject\\class\\istate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -35,12 +35,12 @@
       "RelativeMoniker": "D:0:0:{13322FF6-C896-7952-045E-7D5E4D899CCE}|ScaryMazeProject\\ScaryMazeProject.csproj|solutionrelative:scarymazeproject\\class\\maze.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{13322FF6-C896-7952-045E-7D5E4D899CCE}|ScaryMazeProject\\ScaryMazeProject.csproj|c:\\users\\management\\source\\repos\\scarymaze\\scarymazeproject\\class\\normalstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{13322FF6-C896-7952-045E-7D5E4D899CCE}|ScaryMazeProject\\ScaryMazeProject.csproj|solutionrelative:scarymazeproject\\class\\normalstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{13322FF6-C896-7952-045E-7D5E4D899CCE}|ScaryMazeProject\\ScaryMazeProject.csproj|c:\\users\\management\\source\\repos\\scarymaze\\scarymazeproject\\class\\superstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13322FF6-C896-7952-045E-7D5E4D899CCE}|ScaryMazeProject\\ScaryMazeProject.csproj|solutionrelative:scarymazeproject\\class\\superstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{13322FF6-C896-7952-045E-7D5E4D899CCE}|ScaryMazeProject\\ScaryMazeProject.csproj|c:\\users\\management\\source\\repos\\scarymaze\\scarymazeproject\\class\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{13322FF6-C896-7952-045E-7D5E4D899CCE}|ScaryMazeProject\\ScaryMazeProject.csproj|solutionrelative:scarymazeproject\\class\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{13322FF6-C896-7952-045E-7D5E4D899CCE}|ScaryMazeProject\\ScaryMazeProject.csproj|c:\\users\\management\\source\\repos\\scarymaze\\scarymazeproject\\class\\normalstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13322FF6-C896-7952-045E-7D5E4D899CCE}|ScaryMazeProject\\ScaryMazeProject.csproj|solutionrelative:scarymazeproject\\class\\normalstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{30CB9592-ECF0-4EE8-BE14-E1710F2950F9}|ScaryMazeProject\\ScaryMazeProject.csproj|C:\\Users\\management\\source\\repos\\ScaryMaze\\scarymazeproject\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
@@ -54,15 +54,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             },
             {
               "$type": "Document",
@@ -72,20 +68,21 @@
               "RelativeDocumentMoniker": "ScaryMazeProject\\class\\IState.cs",
               "ToolTip": "C:\\Users\\management\\source\\repos\\ScaryMaze\\ScaryMazeProject\\class\\IState.cs",
               "RelativeToolTip": "ScaryMazeProject\\class\\IState.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAaAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-26T14:55:19.262Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "Ghost.cs",
               "DocumentMoniker": "C:\\Users\\management\\source\\repos\\ScaryMaze\\ScaryMazeProject\\class\\Ghost.cs",
               "RelativeDocumentMoniker": "ScaryMazeProject\\class\\Ghost.cs",
               "ToolTip": "C:\\Users\\management\\source\\repos\\ScaryMaze\\ScaryMazeProject\\class\\Ghost.cs",
               "RelativeToolTip": "ScaryMazeProject\\class\\Ghost.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-03T00:15:01.437Z",
               "EditorCaption": "",
@@ -99,14 +96,15 @@
               "RelativeDocumentMoniker": "ScaryMazeProject\\class\\Entity.cs",
               "ToolTip": "C:\\Users\\management\\source\\repos\\ScaryMaze\\ScaryMazeProject\\class\\Entity.cs",
               "RelativeToolTip": "ScaryMazeProject\\class\\Entity.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAAsAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-26T14:55:12.769Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "Direction.cs",
               "DocumentMoniker": "C:\\Users\\management\\source\\repos\\ScaryMaze\\ScaryMazeProject\\class\\Direction.cs",
               "RelativeDocumentMoniker": "ScaryMazeProject\\class\\Direction.cs",
@@ -115,19 +113,21 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-26T14:54:45.584Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "SuperState.cs",
-              "DocumentMoniker": "C:\\Users\\management\\source\\repos\\ScaryMaze\\ScaryMazeProject\\class\\SuperState.cs",
-              "RelativeDocumentMoniker": "ScaryMazeProject\\class\\SuperState.cs",
-              "ToolTip": "C:\\Users\\management\\source\\repos\\ScaryMaze\\ScaryMazeProject\\class\\SuperState.cs",
-              "RelativeToolTip": "ScaryMazeProject\\class\\SuperState.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAaAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\management\\source\\repos\\ScaryMaze\\ScaryMazeProject\\class\\Player.cs",
+              "RelativeDocumentMoniker": "ScaryMazeProject\\class\\Player.cs",
+              "ToolTip": "C:\\Users\\management\\source\\repos\\ScaryMaze\\ScaryMazeProject\\class\\Player.cs",
+              "RelativeToolTip": "ScaryMazeProject\\class\\Player.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowCIAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T14:55:39.134Z",
+              "WhenOpened": "2026-11-26T14:55:30.254Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -138,9 +138,10 @@
               "RelativeDocumentMoniker": "ScaryMazeProject\\class\\Item.cs",
               "ToolTip": "C:\\Users\\management\\source\\repos\\ScaryMaze\\ScaryMazeProject\\class\\Item.cs",
               "RelativeToolTip": "ScaryMazeProject\\class\\Item.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAaAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-02T23:51:34.415Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -154,6 +155,7 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-03T00:01:11.123Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -164,35 +166,38 @@
               "RelativeDocumentMoniker": "ScaryMazeProject\\class\\Maze.cs",
               "ToolTip": "C:\\Users\\management\\source\\repos\\ScaryMaze\\ScaryMazeProject\\class\\Maze.cs",
               "RelativeToolTip": "ScaryMazeProject\\class\\Maze.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAaAAAAAAAAAA==",
+              "ViewState": "AgIAACsAAAAAAAAAAAAwwA8AAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-02T23:45:25.937Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "NormalState.cs",
-              "DocumentMoniker": "C:\\Users\\management\\source\\repos\\ScaryMaze\\ScaryMazeProject\\class\\NormalState.cs",
-              "RelativeDocumentMoniker": "ScaryMazeProject\\class\\NormalState.cs",
-              "ToolTip": "C:\\Users\\management\\source\\repos\\ScaryMaze\\ScaryMazeProject\\class\\NormalState.cs",
-              "RelativeToolTip": "ScaryMazeProject\\class\\NormalState.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAaAAAAAAAAAA==",
+              "Title": "SuperState.cs",
+              "DocumentMoniker": "C:\\Users\\management\\source\\repos\\ScaryMaze\\ScaryMazeProject\\class\\SuperState.cs",
+              "RelativeDocumentMoniker": "ScaryMazeProject\\class\\SuperState.cs",
+              "ToolTip": "C:\\Users\\management\\source\\repos\\ScaryMaze\\ScaryMazeProject\\class\\SuperState.cs",
+              "RelativeToolTip": "ScaryMazeProject\\class\\SuperState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T14:55:24.719Z",
+              "WhenOpened": "2026-11-26T14:55:39.134Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "Player.cs",
-              "DocumentMoniker": "C:\\Users\\management\\source\\repos\\ScaryMaze\\ScaryMazeProject\\class\\Player.cs",
-              "RelativeDocumentMoniker": "ScaryMazeProject\\class\\Player.cs",
-              "ToolTip": "C:\\Users\\management\\source\\repos\\ScaryMaze\\ScaryMazeProject\\class\\Player.cs",
-              "RelativeToolTip": "ScaryMazeProject\\class\\Player.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAaAAAAAAAAAA==",
+              "Title": "NormalState.cs",
+              "DocumentMoniker": "C:\\Users\\management\\source\\repos\\ScaryMaze\\ScaryMazeProject\\class\\NormalState.cs",
+              "RelativeDocumentMoniker": "ScaryMazeProject\\class\\NormalState.cs",
+              "ToolTip": "C:\\Users\\management\\source\\repos\\ScaryMaze\\ScaryMazeProject\\class\\NormalState.cs",
+              "RelativeToolTip": "ScaryMazeProject\\class\\NormalState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T14:55:30.254Z",
+              "WhenOpened": "2026-11-26T14:55:24.719Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {

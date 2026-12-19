@@ -16,10 +16,11 @@ namespace ScaryMazeProject
 
         public Entity(int row, int column)
         {
-            this.Row = row;
-            this.Column = column;
+            Row = row;
+            Column = column;
         }
 
+        // Override with the inheritors
         public abstract void Draw(Graphics g);
     }
 }

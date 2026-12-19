@@ -8,19 +8,28 @@ namespace ScaryMazeProject
 {
     public sealed class NormalState: IState
     {
-        public void EatApple()
+        private NormalState()
         {
-
         }
 
-        public void TakeDiamond()
-        {
+        public static NormalState Instance { get; } = new NormalState();
 
+        // Restore all of the player's energy to max
+        public void EatApple(Player player)
+        {
+            player.Energy = player.EnergyMax;
+        }
+
+        // Regular value of a diamond
+        public void TakeDiamond(Player player)
+        {
+            player.Diamonds += 1;
         }
         
-        public void HitGhost()
+        // Lose life in normal state
+        public void HitGhost(Player player)
         {
-
+            player.LoseLife();
         }
     }
 }

@@ -8,8 +8,11 @@ namespace ScaryMazeProject
 {
     public interface IState
     {
-        void EatApple();
-        void TakeDiamond();
-        void HitGhost();
+        // Restore energy
+        void EatApple(Player player);
+        // Increase diamond value
+        void TakeDiamond(Player player);
+        // Take damage
+        void HitGhost(Player player);
     }
 }

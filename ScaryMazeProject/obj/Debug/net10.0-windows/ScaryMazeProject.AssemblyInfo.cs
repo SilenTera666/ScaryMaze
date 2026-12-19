@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ScaryMazeProject")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9748569b182d08c0f9357586c9eb31abad163d04")]
 [assembly: System.Reflection.AssemblyProductAttribute("ScaryMazeProject")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ScaryMazeProject")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
